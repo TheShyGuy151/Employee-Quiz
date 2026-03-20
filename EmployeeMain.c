@@ -1,6 +1,5 @@
 //Compile using the following command: gcc employeeMain.c employeeTable.c employeeOne.c 
 
-//gcc employeeMain.c employeeTable.c employeeTwo.c 
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
