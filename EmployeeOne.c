@@ -20,3 +20,31 @@ PtrToEmployee searchEmployeeByName(PtrToConstEmployee ptr, int tableSize, char *
     } 
     return NULL; 
 } 
+
+/* NEW: search by phone */
+PtrToEmployee searchEmployeeByPhone(PtrToConstEmployee ptr, int tableSize, char *targetPhone)
+{
+    const PtrToConstEmployee endPtr = ptr + tableSize;
+
+    for (; ptr < endPtr; ptr++)
+    {
+        if (strcmp(ptr->phone, targetPhone) == 0)
+            return (PtrToEmployee) ptr;
+    }
+
+    return NULL;
+}
+
+/* NEW: search by salary */
+PtrToEmployee searchEmployeeBySalary(PtrToConstEmployee ptr, int tableSize, double targetSalary)
+{
+    const PtrToConstEmployee endPtr = ptr + tableSize;
+
+    for (; ptr < endPtr; ptr++)
+    {
+        if (ptr->salary == targetSalary)
+            return (PtrToEmployee) ptr;
+    }
+
+    return NULL;
+}
